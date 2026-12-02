@@ -1,5 +1,7 @@
 # Gramma
 
+> AI (Claude Code) wrote all the code and documentation for this app. A human (me) provided the instructions and did a quick review of the code. Crazy times.
+
 A native macOS app (SwiftUI) that checks grammar with a small AI model.
 The model runs inside the app on the Apple silicon GPU, with [MLX](https://github.com/ml-explore/mlx-swift).
 No text leaves the computer. No other software is necessary.
