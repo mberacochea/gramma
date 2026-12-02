@@ -1,0 +1,50 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+# Package.resolved stays in git: it pins the dependency versions of the app.
+
+# Xcode and the build script (build/Gramma.app, build/DerivedData, build/xcodebuild.log)
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+*.xcarchive
+
+# Coverage and profiling data
+*.profraw
+*.profdata
+
+# Grammar test results (see README: results/*.jsonl)
+results/
+# Python (bench/score.py)
+__pycache__/
+*.pyc
+
+# Model files: the app downloads them to ~/.cache/huggingface, or bundles them at build time
+*.safetensors
+*.gguf
+
+# Local SQLite files, for example a copy of the history database or snapshot output
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local agent files
+.mi/
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*

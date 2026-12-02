@@ -1,0 +1,48 @@
+{"text": "She don't like apples.", "refs": ["She doesn't like apples."]}
+{"text": "Me and him went to the store yesterday.", "refs": ["He and I went to the store yesterday.", "Him and me went to the store yesterday."]}
+{"text": "Their going to the park after school.", "refs": ["They're going to the park after school.", "They are going to the park after school."]}
+{"text": "The dog wagged it's tail.", "refs": ["The dog wagged its tail."]}
+{"text": "I have went there many times.", "refs": ["I have gone there many times."]}
+{"text": "He is more taller than his brother.", "refs": ["He is taller than his brother."]}
+{"text": "There is less people here than last year.", "refs": ["There are fewer people here than last year."]}
+{"text": "Each of the students have a laptop.", "refs": ["Each of the students has a laptop."]}
+{"text": "I could of finished the report earlier.", "refs": ["I could have finished the report earlier."]}
+{"text": "She gave the book to John and I.", "refs": ["She gave the book to John and me."]}
+{"text": "We was waiting for an hour.", "refs": ["We were waiting for an hour."]}
+{"text": "I recieved your message yesterday.", "refs": ["I received your message yesterday."]}
+{"text": "The results was suprising to everyone.", "refs": ["The results were surprising to everyone."]}
+{"text": "He arrived to the airport late.", "refs": ["He arrived at the airport late.", "He arrived late at the airport."]}
+{"text": "I am agree with your proposal.", "refs": ["I agree with your proposal."]}
+{"text": "She has been working here since five years.", "refs": ["She has been working here for five years.", "She has been working here for five years now."]}
+{"text": "Your welcome to join us for dinner.", "refs": ["You're welcome to join us for dinner."]}
+{"text": "The weather effects my mood.", "refs": ["The weather affects my mood."]}
+{"text": "I didn't see nobody at the meeting.", "refs": ["I didn't see anybody at the meeting.", "I didn't see anyone at the meeting.", "I saw nobody at the meeting."]}
+{"text": "This is a information that you need.", "refs": ["This is the information that you need.", "This is information that you need.", "This is a piece of information that you need.", "This is the information you need."]}
+{"text": "Can you borrow me your pen?", "refs": ["Can you lend me your pen?", "Can I borrow your pen?"]}
+{"text": "If I would have known, I would have come.", "refs": ["If I had known, I would have come.", "Had I known, I would have come."]}
+{"text": "The childrens are playing outside.", "refs": ["The children are playing outside."]}
+{"text": "He go to work by bus every day.", "refs": ["He goes to work by bus every day."]}
+{"text": "We discussed about the budget in the meeting.", "refs": ["We discussed the budget in the meeting."]}
+{"text": "Its been a long time since we last met.", "refs": ["It's been a long time since we last met.", "It has been a long time since we last met."]}
+{"text": "The team are definately going to win.", "refs": ["The team are definitely going to win.", "The team is definitely going to win."]}
+{"text": "I look forward to hear from you.", "refs": ["I look forward to hearing from you."]}
+{"text": "She is one of the best singer in the world.", "refs": ["She is one of the best singers in the world."]}
+{"text": "Between you and I, the plan will fail.", "refs": ["Between you and me, the plan will fail."]}
+{"text": "Yesterday I buy a new phone and it work great.", "refs": ["Yesterday I bought a new phone and it works great.", "Yesterday I bought a new phone and it worked great."]}
+{"text": "The informations in this report is wrong.", "refs": ["The information in this report is wrong."]}
+{"text": "He told me that he will come tomorrow, but he didnt.", "refs": ["He told me that he would come tomorrow, but he didn't.", "He told me that he would come the next day, but he didn't."]}
+{"text": "Our analysis show that the samples was contaminated.", "refs": ["Our analysis shows that the samples were contaminated."]}
+{"text": "The pipeline run on the cluster and produce three output files.", "refs": ["The pipeline runs on the cluster and produces three output files."]}
+{"text": "The data were collected over three years.", "refs": ["The data were collected over three years."]}
+{"text": "Neither of the options is ideal, but we must choose one.", "refs": ["Neither of the options is ideal, but we must choose one."]}
+{"text": "Run `npm install` before you start the server.", "refs": ["Run `npm install` before you start the server."]}
+{"text": "The colour of the sky changes at dusk.", "refs": ["The colour of the sky changes at dusk."]}
+{"text": "And yet, despite everything, she smiled.", "refs": ["And yet, despite everything, she smiled."]}
+{"text": "Can you tell me what time it is?", "refs": ["Can you tell me what time it is?"]}
+{"text": "The samples were sequenced on an Illumina NovaSeq 6000.", "refs": ["The samples were sequenced on an Illumina NovaSeq 6000."]}
+{"text": "I think we should leave early tomorrow.", "refs": ["I think we should leave early tomorrow."]}
+{"text": "Whom did you invite to the party?", "refs": ["Whom did you invite to the party?"]}
+{"text": "The committee has approved the new budget.", "refs": ["The committee has approved the new budget."]}
+{"text": "Last week our team have finished the migration. Unfortunatly, two of the services was still using the old database, so we has to roll back. We will try again on monday.", "refs": ["Last week our team finished the migration. Unfortunately, two of the services were still using the old database, so we had to roll back. We will try again on Monday.", "Last week our team had finished the migration. Unfortunately, two of the services were still using the old database, so we had to roll back. We will try again on Monday."]}
+{"text": "Thank you for you're email. I has attached the documents that you asked for. Please let me know if their is anything else you need.", "refs": ["Thank you for your email. I have attached the documents that you asked for. Please let me know if there is anything else you need."]}
+{"text": "The new version of the app is faster and it uses less memory. Users can now export their reports as PDF files.", "refs": ["The new version of the app is faster and it uses less memory. Users can now export their reports as PDF files."]}
